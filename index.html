@@ -1,0 +1,27 @@
+<!--
+IMPROVEMENTS MADE:
+1. Added aria-live for accessibility (screen readers get updates)
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>HCI Principles Demo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h3>HCI Principles Demo (Colored for Visibility)</h3>
+
+    <button id="actionBtn" aria-live="polite">
+        Process Data (Click me!)
+    </button>
+
+    <div id="status" aria-live="polite">
+        Status will appear here
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
